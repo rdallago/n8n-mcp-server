@@ -38,4 +38,4 @@ El workflow va en línea recta, sin ciclos. Además tiene estos controles en el 
 
 ## Privacidad
 
-Las keys se guardan dentro de n8n, en el volumen `n8n_data`, y no están en este repositorio. Los audios se envían a Groq, y su transcripción a OpenRouter. La página del chat no tiene contraseña: no la expongas a internet.
+Las keys se guardan dentro de n8n, en el volumen `n8n_data`, y no están en este repositorio. Los audios se envían a Groq, y su transcripción a OpenRouter. La página del chat no tiene contraseña.
