@@ -1,0 +1,22 @@
+# Keys y configuración privada
+.env
+.env.*
+!.env.example
+.mcp.json
+.claude/settings.local.json
+*credentials*.json
+
+# Audios: pueden tener conversaciones privadas
+*.ogg
+*.opus
+*.oga
+*.mp3
+*.m4a
+*.wav
+
+# Archivos que no van al repo
+node_modules/
+n8n_data/
+.n8n/
+Thumbs.db
+.DS_Store

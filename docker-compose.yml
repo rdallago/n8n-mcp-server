@@ -1,0 +1,18 @@
+name: chatbot-audios
+
+services:
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:2.50.20
+    container_name: n8n
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5678:5678" # solo se puede abrir desde esta PC
+    environment:
+      - GENERIC_TIMEZONE=America/Argentina/Buenos_Aires
+      - TZ=America/Argentina/Buenos_Aires
+    volumes:
+      - n8n_data:/home/node/.n8n # acá quedan guardados los workflows y keys
+
+volumes:
+  n8n_data:
+    name: n8n_data
